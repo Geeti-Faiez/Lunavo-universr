@@ -1,0 +1,880 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LUNAVO</title>
+    <!-- boxicons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <!-- custom css -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="orbit.css" />
+    <link rel="stylesheet" href="galaxy.css" />
+  </head>
+
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <filter id="liquid">
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency=".012 .02"
+          numOctaves="2"
+          result="n"
+        >
+          <animate
+            attributeName="baseFrequency"
+            dur="14s"
+            values=".012 .02;.02 .012;.012 .02"
+            repeatCount="indefinite"
+          />
+        </feTurbulence>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="45" />
+      </filter>
+    </svg>
+    <div id="loader" aria-hidden="true">LUNAVO<i></i></div>
+
+    <!-- header -->
+    <header class="active">
+      <a href="#" class="logo"> LUNAVO</a>
+      <i class="fa-solid fa-bars-progress" id="menu-icon"></i>
+
+      <nav>
+        <a href="#" class="active">Home</a>
+        <a href="#">services</a>
+        <a href="#">About</a>
+        <a href="#">Portfolio</a>
+        <a href="#">contact</a>
+      </nav>
+    </header>
+
+    <!-- bars background -->
+    <div class="bars-box active">
+      <div class="bar" style="--i: 6"></div>
+      <div class="bar" style="--i: 5"></div>
+      <div class="bar" style="--i: 4"></div>
+      <div class="bar" style="--i: 3"></div>
+      <div class="bar" style="--i: 2"></div>
+      <div class="bar" style="--i: 1"></div>
+    </div>
+    <!-- home section -->
+
+    <section class="home active">
+      <div class="home-detail">
+        <h1>Geeti Nabizada</h1>
+        <h2>
+          I'm
+          <span style="--i: 4" data-text="Graphic Designer"
+            >Graphic Designer</span
+          >
+          <span style="--i: 3" data-text="Motion Graphic Designer"
+            >Motion Graphic Designer</span
+          >
+          <span style="--i: 2" data-text="Painter">Painter</span>
+          <span style="--i: 1" data-text="Web Designer">Web Designer</span>
+        </h2>
+        <p>
+          Hi, I'm glad you're here! Welcome to my personal Website-explore my
+          work, skills, and passions as you take ajourney into my creative
+          world.
+        </p>
+        <div class="btn-sci">
+          <a href="#section" class="btn">Contact Now</a>
+          <div class="sci">
+            <a
+              class="gh"
+              href="https://github.com/Geeti-Faiez"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit my GitHub"
+              data-tip="Visit my GitHub"
+            >
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="#">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="#"><i class="fa-brands fa-discord"></i> </a>
+
+            <a href="#">
+              <i class="fa-brands fa-bluesky"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="home-img">
+        <div class="img-box">
+          <div class="img-item">
+            <img src="home.png" alt="Portrait of Geeti Nabizada" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- services section -->
+    <section class="services">
+      <h2 class="heading">My <span>Services</span></h2>
+      <div class="services-container">
+        <div class="services-box">
+          <div class="icon">
+            <i class="fa-solid fa-code"></i>
+            <a href="#"><i class="fa-solid fa-arrow-left"></i></a>
+          </div>
+          <h3>Web Development</h3>
+          <p>Building responsive, user-friendly Website with modern design</p>
+        </div>
+
+        <div class="services-box">
+          <div class="icon">
+            <i class="fa-solid fa-paintbrush"></i>
+            <a href="#"><i class="fa-solid fa-arrow-left"></i></a>
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>Design that feels natural, looks beautiful, and just work</p>
+        </div>
+
+        <div class="services-box">
+          <div class="icon">
+            <i class="fa-solid fa-palette"></i>
+            <a href="#"><i class="fa-solid fa-arrow-left"></i></a>
+          </div>
+          <h3>Graphic Design</h3>
+          <p>Bold visuals, clear messages-design that speaks.</p>
+        </div>
+
+        <div class="services-box">
+          <div class="icon">
+            <i class="fa-solid fa-arrow-trend-up"></i>
+            <a href="#"><i class="fa-solid fa-arrow-left"></i></a>
+          </div>
+          <h3>SEO</h3>
+          <p>Smart content, higher rankings-be seen where it matters.</p>
+        </div>
+
+        <div class="services-box">
+          <div class="icon">
+            <i class="fa-solid fa-desktop"></i>
+            <a href="#"><i class="fa-solid fa-arrow-left"></i></a>
+          </div>
+          <h3>Video Editing</h3>
+          <p>
+            Purposeful motion that brings stories to life and leaves a lasting
+            impact
+          </p>
+        </div>
+
+        <div class="services-box">
+          <div class="icon">
+            <i class="fa-solid fa-desktop"></i>
+            <a href="#"><i class="fa-solid fa-arrow-left"></i></a>
+          </div>
+          <h3>Photo Editing</h3>
+          <p>
+            Enhancing pixel to uncover beauty, and emotion-where photo become
+            art
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- resume section -->
+    <section class="resume">
+      <div class="resume-container">
+        <div class="resume-box">
+          <h2>My Journey & Capabilities</h2>
+          <p class="desc"></p>
+          <button class="resume-btn active">Professional Experience</button>
+
+          <button class="resume-btn">Skills</button>
+          <button class="resume-btn">About Me</button>
+          <button class="resume-btn">Certifications</button>
+        </div>
+
+        <div class="resume-box">
+          <div class="resume-detail education active">
+            <p class="eyebrow">Professional Experience</p>
+            <h2 class="heading">From Passion to <span>Profession</span></h2>
+            <div class="resume-list">
+              <div class="resume-item">
+                <h3>Web Developer</h3>
+                <p>
+                  Building responsive and interactive websites using HTML, CSS,
+                  JavaScript, and modern web technologies. Focused on creating
+                  clean, user-friendly digital experiences.
+                </p>
+              </div>
+              <div class="resume-item">
+                <h3>Graphic Designer</h3>
+                <p>
+                  Over 3 years of experience in graphic design, including
+                  branding, logo design, social media graphics, presentations,
+                  posters, banners, and visual content.
+                </p>
+              </div>
+              <div class="resume-item">
+                <h3>Web Development Instructor</h3>
+                <p>
+                  Teaching web development fundamentals, including HTML, CSS,
+                  JavaScript, and practical website development.
+                </p>
+              </div>
+              <div class="resume-item">
+                <h3>Computer Instructor</h3>
+                <p>
+                  Teaching computer skills, ICDL, Microsoft Office, and
+                  essential digital literacy.
+                </p>
+              </div>
+              <div class="resume-item">
+                <h3>English Instructor</h3>
+                <p>
+                  Teaching English language skills and helping learners improve
+                  their communication and practical language abilities.
+                </p>
+              </div>
+              <div class="resume-item">
+                <h3>Drawing &amp; Painting Instructor</h3>
+                <p>
+                  Teaching drawing and painting techniques, developing artistic
+                  skills, and helping students express their creativity through
+                  visual art.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="resume-detail skills">
+            <h2 class="heading">Core <span> Competencies </span></h2>
+            <p class="desc"></p>
+            <div class="resume-list">
+              <div class="resume-item">
+                <i class="fa-brands fa-html5"></i>
+                <span>HTML5</span>
+                <b class="meter" aria-hidden="true" style="--l: 0.9"></b>
+              </div>
+              <div class="resume-item">
+                <i class="fa-brands fa-css3-alt"></i>
+
+                <span>CSS3</span>
+                <b class="meter" aria-hidden="true" style="--l: 0.9"></b>
+              </div>
+              <div class="resume-item">
+                <i class="fa-brands fa-js"></i>
+
+                <span>JavaScript</span>
+                <b class="meter" aria-hidden="true" style="--l: 0.8"></b>
+              </div>
+              <div class="resume-item">
+                <i class="fa-brands fa-react"></i>
+
+                <span>React.js</span>
+                <b class="meter" aria-hidden="true" style="--l: 0.75"></b>
+              </div>
+              <div class="resume-item">
+                <i class="fa-brands fa-vuejs"></i>
+
+                <span>Vue.js</span>
+                <b class="meter" aria-hidden="true" style="--l: 0.65"></b>
+              </div>
+              <div class="resume-item">
+                <i class="fa-brands fa-html5"></i>
+
+                <span>Tailwind Css</span>
+                <b class="meter" aria-hidden="true" style="--l: 0.75"></b>
+              </div>
+              <div class="resume-item">
+                <i class="fa-brands fa-node-js"></i>
+
+                <span>Node.js</span>
+                <b class="meter" aria-hidden="true" style="--l: 0.65"></b>
+              </div>
+              <div class="resume-item">
+                <i class="fa-brands fa-node-js"></i>
+                <span>MongoDB</span>
+                <b class="meter" aria-hidden="true" style="--l: 0.6"></b>
+              </div>
+            </div>
+          </div>
+
+          <div class="resume-detail about">
+            <h2 class="heading">The Mind<span> Behind the Code</span></h2>
+            <p class="desc"></p>
+            <div class="resume-list">
+              <div class="resume-item">
+                <p>Geeti<span>Faiez</span></p>
+              </div>
+
+              <div class="resume-item">
+                <p>Gender<span>Female</span></p>
+              </div>
+              <div class="resume-item">
+                <p>Nationality<span>Afghan</span></p>
+              </div>
+              <div class="resume-item">
+                <p>Experience<span>5+ Years</span></p>
+              </div>
+              <div class="resume-item">
+                <p>Full Time<span>Available</span></p>
+              </div>
+              <div class="resume-item">
+                <p>Freelance<span>Available</span></p>
+              </div>
+              <div class="resume-item">
+                <p>Email<span>geetifaiez@gmail.com</span></p>
+              </div>
+              <div class="resume-item">
+                <p>Languages<span>English, Dari, Turkish, Russian</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="resume-detail certs">
+            <h2 class="heading">Certifications <span>&amp; Courses</span></h2>
+            <div class="chips">
+              <button class="chip on" data-f="All" aria-pressed="true">
+                All</button
+              ><button
+                class="chip"
+                data-f="Web & Programming"
+                aria-pressed="false"
+              >
+                Web & Programming</button
+              ><button class="chip" data-f="AI" aria-pressed="false">AI</button
+              ><button class="chip" data-f="Language" aria-pressed="false">
+                Language
+              </button>
+            </div>
+            <div class="gallery">
+              <article class="cert" data-cat="Web & Programming">
+                <button
+                  class="shot"
+                  aria-label="Preview Introduction to Web Development with HTML, CSS, JavaScript certificate"
+                >
+                  <img
+                    src="cert_web.webp"
+                    alt="Introduction to Web Development with HTML, CSS, JavaScript certificate"
+                    loading="lazy"
+                  />
+                </button>
+                <p>IBM · Coursera · Dec 19, 2026</p>
+                <h3>
+                  Introduction to Web Development with HTML, CSS, JavaScript
+                </h3>
+                <p>Credential ID: APBGTQ7QNVAO</p>
+                <a
+                  class="btn"
+                  href="https://coursera.org/verify/APBGTQ7QNVAO"
+                  target="_blank"
+                  rel="noopener"
+                  >View Credential</a
+                >
+              </article>
+              <article class="cert" data-cat="Language">
+                <button
+                  class="shot"
+                  aria-label="Preview IELTS Writing Section Skills Mastery certificate"
+                >
+                  <img
+                    src="cert_ielts.webp"
+                    alt="IELTS Writing Section Skills Mastery certificate"
+                    loading="lazy"
+                  />
+                </button>
+                <p>
+                  University of California, Irvine · Coursera · Dec 15, 2026
+                </p>
+                <h3>IELTS Writing Section Skills Mastery</h3>
+                <p>Credential ID: 4DTEKLAUC89X</p>
+                <a
+                  class="btn"
+                  href="https://coursera.org/verify/4DTEKLAUC89X"
+                  target="_blank"
+                  rel="noopener"
+                  >View Credential</a
+                >
+              </article>
+              <article class="cert" data-cat="Web & Programming">
+                <button
+                  class="shot"
+                  aria-label="Preview Introduction to Python for Developers certificate"
+                >
+                  <img
+                    src="cert_python.webp"
+                    alt="Introduction to Python for Developers certificate"
+                    loading="lazy"
+                  />
+                </button>
+                <p>DataCamp · Oct 5, 2026</p>
+                <h3>Introduction to Python for Developers</h3>
+                <p>Credential ID: #50,167,663</p>
+                <small>No verification link on certificate</small>
+              </article>
+              <article class="cert" data-cat="AI">
+                <button
+                  class="shot"
+                  aria-label="Preview Understanding Prompt Engineering certificate"
+                >
+                  <img
+                    src="cert_prompt.webp"
+                    alt="Understanding Prompt Engineering certificate"
+                    loading="lazy"
+                  />
+                </button>
+                <p>DataCamp · Sep 9, 2026</p>
+                <h3>Understanding Prompt Engineering</h3>
+                <p>Credential ID: #49,555,731</p>
+                <small>No verification link on certificate</small>
+              </article>
+              <article class="cert" data-cat="Language">
+                <button
+                  class="shot"
+                  aria-label="Preview Perfect Tenses and Modals certificate"
+                >
+                  <img
+                    src="cert_perfect.webp"
+                    alt="Perfect Tenses and Modals certificate"
+                    loading="lazy"
+                  />
+                </button>
+                <p>University of California, Irvine · Coursera · Sep 6, 2026</p>
+                <h3>Perfect Tenses and Modals</h3>
+                <p>Credential ID: HQ7T4E0VMZZA</p>
+                <a
+                  class="btn"
+                  href="https://coursera.org/verify/HQ7T4E0VMZZA"
+                  target="_blank"
+                  rel="noopener"
+                  >View Credential</a
+                >
+              </article>
+              <article class="cert" data-cat="AI">
+                <button
+                  class="shot"
+                  aria-label="Preview Understanding ChatGPT certificate"
+                >
+                  <img
+                    src="cert_chatgpt.webp"
+                    alt="Understanding ChatGPT certificate"
+                    loading="lazy"
+                  />
+                </button>
+                <p>DataCamp · Aug 28, 2026</p>
+                <h3>Understanding ChatGPT</h3>
+                <p>Credential ID: #49,551,572</p>
+                <small>No verification link on certificate</small>
+              </article>
+              <article class="cert" data-cat="Language">
+                <button
+                  class="shot"
+                  aria-label="Preview Simple Past Tense certificate"
+                >
+                  <img
+                    src="cert_past.webp"
+                    alt="Simple Past Tense certificate"
+                    loading="lazy"
+                  />
+                </button>
+                <p>
+                  University of California, Irvine · Coursera · Aug 15, 2026
+                </p>
+                <h3>Simple Past Tense</h3>
+                <p>Credential ID: WL2JB58LTX1T</p>
+                <a
+                  class="btn"
+                  href="https://coursera.org/verify/WL2JB58LTX1T"
+                  target="_blank"
+                  rel="noopener"
+                  >View Credential</a
+                >
+              </article>
+              <article class="cert" data-cat="Language">
+                <button
+                  class="shot"
+                  aria-label="Preview Questions, Present Progressive and Future Tenses certificate"
+                >
+                  <img
+                    src="cert_progressive.webp"
+                    alt="Questions, Present Progressive and Future Tenses certificate"
+                    loading="lazy"
+                  />
+                </button>
+                <p>
+                  University of California, Irvine · Coursera · Aug 12, 2026
+                </p>
+                <h3>Questions, Present Progressive and Future Tenses</h3>
+                <p>Credential ID: PWF8HMG93DGU</p>
+                <a
+                  class="btn"
+                  href="https://coursera.org/verify/PWF8HMG93DGU"
+                  target="_blank"
+                  rel="noopener"
+                  >View Credential</a
+                >
+              </article>
+              <article class="cert" data-cat="Language">
+                <button
+                  class="shot"
+                  aria-label="Preview Word Forms and Simple Present Tense certificate"
+                >
+                  <img
+                    src="cert_present.webp"
+                    alt="Word Forms and Simple Present Tense certificate"
+                    loading="lazy"
+                  />
+                </button>
+                <p>
+                  University of California, Irvine · Coursera · Aug 12, 2026
+                </p>
+                <h3>Word Forms and Simple Present Tense</h3>
+                <p>Credential ID: PMRV0UPEA285</p>
+                <a
+                  class="btn"
+                  href="https://coursera.org/verify/PMRV0UPEA285"
+                  target="_blank"
+                  rel="noopener"
+                  >View Credential</a
+                >
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- portfolio section -->
+    <section class="portfolio">
+      <h2 class="heading">Latest <span>Project</span></h2>
+      <div class="portfolio-container">
+        <div class="portfolio-box">
+          <div class="portfolio-detail active">
+            <p class="numb">01</p>
+
+            <h3>Frontend Project</h3>
+            <p>
+              Interactive and fully responsive UI built with Vue.js Styled using
+              Tailwind CSS for clean, utility-first design Focused on speed,
+              usability, and modern user experience
+            </p>
+            <div class="tech">
+              <p>HTML5, CSS3, JavaScript, spline</p>
+            </div>
+            <div class="live-github">
+              <a href="#"
+                ><i class="fa-solid fa-chevron-left"></i>
+                <span>Live Project</span></a
+              >
+              <a href="#"
+                ><i class="fa-brands fa-github"></i
+                ><span>Github Repository</span></a
+              >
+            </div>
+          </div>
+
+          <div class="portfolio-detail">
+            <p class="numb">02</p>
+            <h3>Full Stack Project</h3>
+            <p>
+              A modern and responsive portfolio showcasing full stack projects
+              Built with Vue.js, Tailwind CSS, and Node.js Focused on clean
+              design, performance, and real-world functionality
+            </p>
+            <div class="tech">
+              <p>MongoDb, Express.js, React.js, Node.js, Figma</p>
+            </div>
+            <div class="live-github">
+              <a href="#"
+                ><i class="fa-solid fa-chevron-left"></i>
+                <span>Live Project</span></a
+              >
+              <a href="#"
+                ><i class="fa-brands fa-github"></i
+                ><span>Github Repository</span></a
+              >
+            </div>
+          </div>
+
+          <div class="portfolio-detail">
+            <p class="numb">03</p>
+            <h3>Frontend Project</h3>
+            <p>
+              Interactive and fully responsive UI built with Vue.js Styled using
+              Tailwind CSS for clean, utility-first design Focused on speed,
+              usability, and modern user experience
+            </p>
+            <div class="tech">
+              <p>React.js, Tailwind CSS</p>
+            </div>
+            <div class="live-github">
+              <a href="#"
+                ><i class="fa-solid fa-chevron-left"></i>
+                <span>Live Project</span></a
+              >
+              <a href="#"
+                ><i class="fa-brands fa-github"></i
+                ><span>Github Repository</span></a
+              >
+            </div>
+          </div>
+
+          <div class="portfolio-detail">
+            <p class="numb">04</p>
+            <h3>Full Stack Project</h3>
+            <p>
+              A modern and responsive portfolio showcasing full stack projects
+              Built with Vue.js, Tailwind CSS, and Node.js Focused on clean
+              design, performance, and real-world functionality
+            </p>
+            <div class="tech">
+              <p>MongoDB, Express.js, Node.js, Figma</p>
+            </div>
+            <div class="live-github">
+              <a href="#"
+                ><i class="fa-solid fa-chevron-left"></i>
+                <span>Live Project</span></a
+              >
+              <a href="#"
+                ><i class="fa-brands fa-github"></i
+                ><span>Github Repository</span></a
+              >
+            </div>
+          </div>
+
+          <div class="portfolio-detail">
+            <p class="numb">05</p>
+            <h3>Frontend Project</h3>
+            <p>
+              Interactive and fully responsive UI built with Vue.js Styled using
+              Tailwind CSS for clean, utility-first design Focused on speed,
+              usability, and modern user experience
+            </p>
+            <div class="tech">
+              <p>Vue.js, Tailwind CSS</p>
+            </div>
+            <div class="live-github">
+              <a href="#"
+                ><i class="fa-solid fa-chevron-left"></i>
+                <span>Live Project</span></a
+              >
+              <a href="#"
+                ><i class="fa-brands fa-github"></i
+                ><span>Github Repository</span></a
+              >
+            </div>
+          </div>
+
+          <div class="portfolio-detail">
+            <p class="numb">06</p>
+            <h3>Full Stack Project</h3>
+            <p>
+              A modern and responsive portfolio showcasing full stack projects
+              Built with Vue.js, Tailwind CSS, and Node.js Focused on clean
+              design, performance, and real-world functionality
+            </p>
+            <div class="tech">
+              <p>MongoDB, Express.js, vue.js, Node.js, Figma</p>
+            </div>
+            <div class="live-github">
+              <a href="#"
+                ><i class="fa-solid fa-chevron-left"></i>
+                <span>Live Project</span></a
+              >
+              <a href="#"
+                ><i class="fa-brands fa-github"></i
+                ><span>Github Repository</span></a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-box">
+          <div class="portfolio-carousel">
+            <div class="img-slide">
+              <div class="img-item">
+                <img
+                  src="portfolio1.webp"
+                  alt="Project 1 website design"
+                  loading="lazy"
+                />
+              </div>
+              <div class="img-item">
+                <img
+                  src="portfolio2.webp"
+                  alt="Project 2 website design"
+                  loading="lazy"
+                />
+              </div>
+              <div class="img-item">
+                <img
+                  src="portfolio3.webp"
+                  alt="Project 3 website design"
+                  loading="lazy"
+                />
+              </div>
+              <div class="img-item">
+                <img
+                  src="portfolio4.webp"
+                  alt="Project 4 website design"
+                  loading="lazy"
+                />
+              </div>
+              <div class="img-item">
+                <img
+                  src="portfolio5.webp"
+                  alt="Project 5 website design"
+                  loading="lazy"
+                />
+              </div>
+              <div class="img-item">
+                <img
+                  src="portfolio6.webp"
+                  alt="Project 6 website design"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="navigation">
+            <button class="arrow-left disabled">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button class="arrow-right">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- contact section -->
+    <!-- contact section -->
+    <!-- contact section -->
+    <section class="contact">
+      <div class="contact-container">
+        <div class="contact-box">
+          <h2>Let's Work Together</h2>
+          <p class="desc">
+            We are here to work together and achieve great things.
+          </p>
+
+          <div class="contact-detail">
+            <i class="fa-solid fa-envelope"></i>
+            <div class="detail">
+              <p>Email</p>
+              <p>geetifaiez@gmail.com</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-box">
+          <form id="contactForm">
+            <h2 class="heading">Contact <span>Me!</span></h2>
+            <div class="field-box">
+              <input
+                type="text"
+                id="fullName"
+                placeholder="Full Name"
+                required
+              />
+              <input
+                type="email"
+                id="email"
+                placeholder="Email Address"
+                required
+              />
+              <input
+                type="text"
+                id="phone"
+                placeholder="Phone Number"
+                required
+              />
+              <input
+                type="text"
+                id="subject"
+                placeholder="Email Subject"
+                required
+              />
+              <textarea
+                id="message"
+                placeholder="Your Message"
+                required
+              ></textarea>
+              <button type="submit" class="btn">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.24.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.24.0/firebase-database-compat.js"></script>
+
+    <script>
+      // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+      const firebaseConfig = {
+        apiKey: "AIzaSyCYY-JgJstVDC91VqynkhyQPU1b5BHxe84",
+        authDomain: "lunavocontact.firebaseapp.com",
+        databaseURL: "https://lunavocontact-default-rtdb.firebaseio.com",
+        projectId: "lunavocontact",
+        storageBucket: "lunavocontact.firebasestorage.app",
+        messagingSenderId: "1083664044184",
+        appId: "1:1083664044184:web:a6c8ab16e97fb1062b40ed",
+        measurementId: "G-6GL7W6N2ML",
+      };
+      // Initialize Firebase
+      firebase.initializeApp(firebaseConfig);
+      const database = firebase.database();
+
+      // Handle form submit
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          const fullName = document.getElementById("fullName").value;
+          const email = document.getElementById("email").value;
+          const phone = document.getElementById("phone").value;
+          const subject = document.getElementById("subject").value;
+          const message = document.getElementById("message").value;
+
+          database
+            .ref("messages")
+            .push({
+              fullName,
+              email,
+              phone,
+              subject,
+              message,
+              timestamp: new Date().toISOString(),
+            })
+            .then(() => {
+              alert("✅ Message sent successfully!");
+              document.getElementById("contactForm").reset();
+            })
+            .catch((error) => {
+              alert("❌ Error sending message: " + error.message);
+            });
+        });
+    </script>
+
+    <script>
+      // فعال کردن دستی hover برای دستگاه‌های لمسی
+      document
+        .querySelectorAll(".resume-detail.skills .resume-item")
+        .forEach((item) => {
+          item.addEventListener("touchstart", () => {
+            // حذف کلاس hovered از بقیه
+            document
+              .querySelectorAll(".resume-detail.skills .resume-item")
+              .forEach((i) => i.classList.remove("hovered"));
+            // اضافه کردن به آیتمی که لمس شد
+            item.classList.add("hovered");
+          });
+        });
+    </script>
+
+    <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="orbit.js"></script>
+    <script src="galaxy.js"></script>
+  </body>
+</html>
