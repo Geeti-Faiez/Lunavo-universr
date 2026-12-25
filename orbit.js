@@ -6,7 +6,7 @@ const small = matchMedia('(max-width: 768px)').matches;
 let mx = 0, my = 0, px = -99, py = -99, rx = -99, ry = -99;
 
 const art = document.querySelector('.home-img');
-const roles = ['Graphic Designer','Motion Graphic Designer','Painter','Web Designer']
+const roles = ['Graphic Designer','Motion Graphic Designer','Painter','Front-End Developer']
   .map(t => add(art, 'span', {className:'role', textContent:t}));
 add(document.querySelector('.home'), 'div', {className:'marquee', ariaHidden:'true'})
   .innerHTML = '<span>' + 'Design · Motion · Painting · Web · '.repeat(8) + '</span>';
